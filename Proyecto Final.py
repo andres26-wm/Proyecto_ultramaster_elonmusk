@@ -31,7 +31,7 @@ opcion = ""
 
 while opcion != "7":
 
-    print("\n========================================")
+    print("\n=======================================")
     print("          BOLETERIA DE CINE")
     print("========================================")
     print("1. Mostrar funciones y puestos disponibles")
