@@ -41,7 +41,7 @@ while opcion != "7":
     print("5. Cancelar una compra")
     print("6. Mostrar resumen general")
     print("7. Salir")
-    print("========================================")
+    print("=======================================")
 
     opcion = input("Seleccione una opcion: ").strip()
 
